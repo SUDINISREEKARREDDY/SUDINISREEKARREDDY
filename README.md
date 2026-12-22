@@ -1,60 +1,48 @@
 # Hi, I'm Sreekar Reddy
 
-### Software Engineer | Java | Spring Boot | Python | AI/ML
+**AI/ML engineer and Python backend developer** · Hyderabad, India · B.Tech in AI and ML, 2026
 
-I’m an AI/ML engineering graduate interested in building reliable backend systems, REST APIs, and intelligent applications. My interests align with developing scalable software, writing maintainable code, solving engineering problems, and applying AI to real-world use cases.
+I build applications around language models: retrieval over documents, local LLMs, and the APIs and databases behind them.
+I'm looking for my first full-time role in AI engineering, backend or software development.
 
-I enjoy working across backend development, databases, machine learning, and LLM-powered applications, with a focus on clean implementation and practical problem-solving.
+[LinkedIn](https://www.linkedin.com/in/sreekar18/) · [LeetCode](https://leetcode.com/u/sreekarsudini/)
 
-## Technical Skills
+## Projects
 
-- **Languages:** Java, Python, JavaScript, SQL, C++
-- **Backend Engineering:** Node.js, Express.js, REST APIs
-- **Databases:** MySQL, PostgreSQL, MongoDB
-- **Software Engineering:** OOP, Data Structures & Algorithms, Unit Testing, API Integration
-- **AI/ML:** Machine Learning, LLM Integration
-- **Frontend:** React.js, Angular, HTML, CSS
-- **Tools:** Git, GitHub, Postman
+### [Medibot: medical question answering with RAG](https://github.com/SUDINISREEKARREDDY/Medibot-Intelligent-Healthcare)
+Answers questions from a 637-page medical book. It splits the text into chunks, stores embeddings in Pinecone, and passes the three
+closest passages to Llama 3.2 3B running locally.
+`Python` `Flask` `LangChain` `Pinecone` `Ollama`
 
-## Featured Projects
+### [LearnNova: AI-powered coding platform](https://github.com/SUDINISREEKARREDDY/Learn-Nova-AI-Powered-Learning-Platform)
+Learn, write and run code in the browser, with a local AI chatbot and quiz generator. Repairs and checks the small model's
+broken JSON before a quiz reaches the page.
+`Node.js` `Express` `MongoDB` `EJS` `Judge0` `Ollama`
 
-### Medibot — AI Healthcare Assistant
-An AI-powered healthcare assistant integrating an LLM REST API with a Spring Boot backend.
+### [JARVIS: a private voice assistant for macOS](https://github.com/SUDINISREEKARREDDY/jarvis-assistant)
+Chat and voice that run entirely on one Mac, with no cloud APIs. Saves nothing without a "yes" and uses a fixed list of safe tools.
+I set the goals, approved the design and tested it; an AI coding assistant wrote much of the code.
+`FastAPI` `React` `SQLite` `Ollama` `speech models`
 
-**Focus areas:** Backend development, API integration, healthcare-oriented application development, and AI-powered interactions.
+### [Cancer stage classification](https://github.com/SUDINISREEKARREDDY/Personalized-Cancer-Diagnosis-Using-Machine-Learning)
+A group project comparing Random Forest and Logistic Regression behind a Flask API. The README explains why its perfect score comes
+from the dataset and not from the model.
+`scikit-learn` `pandas` `Flask`
 
-### LearnNova — AI-Powered Coding Learning Platform
-An AI-powered learning platform designed to support coding practice and AI-assisted feedback.
+### [Smart Task Management](https://github.com/SUDINISREEKARREDDY/Smart-Task-Managemen)
+A REST API that orders tasks by their dependencies, priority and deadline, using a topological sort with a priority queue.
+`Java` `Spring Boot` `MongoDB`
 
-**Focus areas:** Backend APIs, database workflows, full-stack development, and LLM integration.
+## Skills
 
-### Personalized Cancer Diagnosis
-A machine-learning classification project using Logistic Regression and Random Forest to explore predictive modeling.
+| | |
+|---|---|
+| **Languages** | Python, Java, JavaScript, SQL, C++ |
+| **AI** | RAG, embeddings, prompt design, LangChain, Pinecone, Ollama, scikit-learn, pandas |
+| **Backend** | Flask, FastAPI, Express, Spring Boot, REST APIs |
+| **Data** | MongoDB, MySQL, PostgreSQL |
+| **Tools** | Git, Docker, Postman |
 
-**Focus areas:** Data preprocessing, classification, model evaluation, and comparing model performance.
+## Problem solving
 
-### AI Software Engineer — GitHub Repository Agent
-Currently building an AI agent to analyze GitHub repositories, understand software issues, reason about code, and assist with software engineering tasks.
-
-**Focus areas:** Repository analysis, code understanding, LLM integration, and engineering workflow automation.
-
-## Problem Solving
-
-- Solved 250+ LeetCode problems
-- Peak contest rating: 1453
-- 150+ day coding streak
-
-I use problem-solving practice to strengthen my understanding of algorithms, data structures, and programming fundamentals.
-
-## What I'm Focused On
-
-- Building backend applications with Java and Spring Boot
-- Writing maintainable, testable code
-- Strengthening DSA and software engineering fundamentals
-- Designing reliable REST APIs and database-backed applications
-- Building practical AI-powered developer tools
-
-## Connect With Me
-
-- **LinkedIn:** www.linkedin.com/in/sreekar18
-
+250+ LeetCode problems solved · peak contest rating 1453 · 150+ day streak
